@@ -120,7 +120,7 @@ pronunciation_coach/
   run_app.bat            starts the app on Windows (double-click)
 ```
 
-## 5. The signal processing chain (for the viva)
+## 5. The signal processing chain 
 
 1. **Decode.** `soundfile` reads wav, flac, ogg and mp3. Anything else (for example webm) goes
    through `ffmpeg`. librosa 1.0 removed its old audioread decoder, so ffmpeg is called directly.
